@@ -9,6 +9,7 @@
 
 
 
+
 **Two attendance methods:** (1) a phone camera scans the QR on the member's ID card, or (2) the member signs with their Android phone fingerprint (WebAuthn passkey, built-in platform authenticator only). The IoT terminal webhook was removed; apply `202611200001_remove_iot_terminal.sql`. Older sections below that mention IoT terminals are historical.
 
 **Limit:** a web page can't force fingerprint specifically; if no fingerprint is enrolled, Android may offer its PIN/pattern.
